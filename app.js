@@ -245,5 +245,102 @@
   } else {
     revealEls.forEach((el) => el.classList.add('is-visible'));
   }
+
+  // 8. Easter Eggs créoles discrets
+  let activeToast = null;
+  function showEasterToast(message) {
+    if (activeToast) activeToast.remove();
+
+    const toast = document.createElement('div');
+    toast.className = 'easter-toast';
+    toast.setAttribute('role', 'status');
+
+    const textSpan = document.createElement('span');
+    textSpan.textContent = message;
+
+    const closeBtn = document.createElement('button');
+    closeBtn.type = 'button';
+    closeBtn.className = 'easter-toast-close';
+    closeBtn.setAttribute('aria-label', 'Fermer');
+    closeBtn.textContent = '×';
+    closeBtn.addEventListener('click', () => toast.remove());
+
+    toast.append(textSpan, closeBtn);
+    document.body.appendChild(toast);
+    activeToast = toast;
+
+    setTimeout(() => {
+      if (toast.isConnected) toast.remove();
+    }, 6500);
+  }
+
+  function launchTropicalConfetti() {
+    const emojis = ['🌺', '🌿', '🌶️', '🍋', '🥥'];
+    for (let i = 0; i < 22; i += 1) {
+      const piece = document.createElement('span');
+      piece.className = 'tropical-confetti';
+      piece.textContent = emojis[i % emojis.length];
+      piece.style.left = `${Math.random() * 96 + 2}vw`;
+      piece.style.animationDuration = `${2.2 + Math.random() * 1.6}s`;
+      piece.style.animationDelay = `${Math.random() * 0.4}s`;
+      document.body.appendChild(piece);
+      piece.addEventListener('animationend', () => piece.remove());
+    }
+  }
+
+  // Easter Egg 1 : 5 clics sur la feuille 🌿 du logo
+  const brandMark = document.getElementById('brandMark');
+  let logoClicks = 0;
+  if (brandMark) {
+    brandMark.addEventListener('click', () => {
+      logoClicks += 1;
+      if (logoClicks === 5) {
+        logoClicks = 0;
+        showEasterToast(
+          "🌿 Secret de Tatie Sylvie : le vrai colombo commence toujours par une marinade de 24h au citron vert, ail et bois d'Inde !"
+        );
+      }
+    });
+  }
+
+  // Easter Egg 2 : clic sur le piment 🌶️
+  const secretPepper = document.getElementById('secretPepper');
+  if (secretPepper) {
+    secretPepper.addEventListener('click', () => {
+      showEasterToast(
+        '🌶️ Pas de panique : ici on cuisine au piment végétarien, tout le parfum de la Guadeloupe sans brûler !'
+      );
+    });
+  }
+
+  // Easter Egg 3 : clic sur 🌺 dans le footer ou taper "tatie" / "gwada"
+  const secretHibiscus = document.getElementById('secretHibiscus');
+  if (secretHibiscus) {
+    secretHibiscus.addEventListener('click', () => {
+      launchTropicalConfetti();
+      showEasterToast('🌺 Mèsi anpil ! Bon appétit avec Tatie Créole à Trois-Rivières !');
+    });
+  }
+
+  let keyBuffer = '';
+  document.addEventListener('keydown', (e) => {
+    const tag = e.target?.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+    if (e.key.length === 1) {
+      keyBuffer = (keyBuffer + e.key.toLowerCase()).slice(-5);
+      if (keyBuffer === 'tatie' || keyBuffer === 'gwada') {
+        keyBuffer = '';
+        launchTropicalConfetti();
+        showEasterToast('🌺 An nou ay ! Bienvenue dans la cuisine de Tatie Créole !');
+      }
+    }
+  });
+
+  // Petit clin d'œil dans la console développeur
+  console.log(
+    '%c🌿 Tatie Créole %c— Cuisine de Guadeloupe par Sylvie (Trois-Rivières). Astuce : tapez "tatie" ou "gwada" sur la page !',
+    'background:#1E4D3B;color:#E5A93C;padding:4px 8px;border-radius:4px;font-weight:bold;',
+    'color:#C85A32;font-weight:600;'
+  );
 })();
 
