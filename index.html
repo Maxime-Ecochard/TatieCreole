@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tatie Créole — Cuisine de Guadeloupe & Traiteur à Trois-Rivières</title>
+  <meta
+    name="description"
+    content="Tatie Créole par Sylvie : cuisine traditionnelle de Guadeloupe, plats du quotidien et buffets traiteur sur mesure à Trois-Rivières et en Basse-Terre. Click & Collect ou livraison."
+  />
+
+  <!-- Google Fonts : Fraunces (éditorial chaleureux), Caveat (touche manuscrite), Plus Jakarta Sans (lisibilité mobile) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Lien d'évitement accessibilité -->
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+  <!-- En-tête & Navigation sticky -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Accueil Tatie Créole">
+        <span class="brand-mark" aria-hidden="true">🌿</span>
+        <span class="brand-text">
+          <span class="brand-name">Tatie Créole</span>
+          <span class="brand-sub">Par Sylvie • Guadeloupe</span>
+        </span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+        aria-label="Ouvrir le menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="#qui-est-tatie" class="nav-link">Sylvie</a></li>
+          <li><a href="#la-carte" class="nav-link">La Carte</a></li>
+          <li><a href="#commande-livraison" class="nav-link">Commander &amp; Devis</a></li>
+          <li><a href="#infos-pratiques" class="nav-link">Infos</a></li>
+        </ul>
+        <a href="#commande-livraison" class="btn btn-primary btn-sm nav-cta">
+          Demander un devis
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. HERO SECTION -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media">
+        <img
+          src="assets/images/hero-feast.jpg"
+          alt="Table généreuse de spécialités créoles de Guadeloupe : colombo doré au curcuma, accras croustillants, gratin de christophine et épices fraîches"
+          class="hero-img"
+          width="1600"
+          height="900"
+        />
+        <div class="hero-overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-badge">
+          <span class="dot" aria-hidden="true"></span>
+          Trois-Rivières &amp; Basse-Terre • Fait maison chaque matin
+        </div>
+        <h1 id="hero-title" class="hero-title">
+          La vraie cuisine de Guadeloupe, faite avec amour par
+          <span class="handwritten-accent">Tatie Créole</span>.
+        </h1>
+        <p class="hero-lead">
+          Des plats du quotidien mijotés aux épices péyi jusqu'aux buffets
+          généreux pour vos fêtes de famille. Commandez en quelques clics pour
+          un retrait à Trois-Rivières ou une livraison en Basse-Terre.
+        </p>
+        <div class="hero-actions">
+          <a href="#la-carte" class="btn btn-secondary">
+            Découvrir la carte
+          </a>
+          <a href="#commande-livraison" class="btn btn-primary">
+            Commander / Demander un devis
+          </a>
+        </div>
+
+        <ul class="hero-highlights" aria-label="Engagements Tatie Créole">
+          <li><strong>100 % Fait Maison</strong> • Produits frais du marché</li>
+          <li><strong>Click &amp; Collect</strong> • Retrait à Trois-Rivières</li>
+          <li><strong>Sur Mesure</strong> • Solo, famille ou événements</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 2. SECTION "QUI EST TATIE CRÉOLE ?" (Sylvie) -->
+    <section class="section about-section" id="qui-est-tatie" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <div class="portrait-frame">
+            <img
+              src="assets/images/sylvie-portrait.jpg"
+              alt="Sylvie, alias Tatie Créole, souriante dans sa cuisine avec des herbes fraîches et des épices de Guadeloupe"
+              class="portrait-img"
+              loading="lazy"
+              width="800"
+              height="1000"
+            />
+            <div class="portrait-caption">
+              <span class="handwritten-tag">« Cuisiner, c'est partager le soleil de chez nous. »</span>
+              <span class="caption-author">— Sylvie</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <p class="section-eyebrow">Qui est Tatie Créole ?</p>
+          <h2 id="about-title" class="section-title">
+            Le savoir-faire de Sylvie, entre tradition guadeloupéenne et générosité.
+          </h2>
+          <p class="about-text">
+            Derrière <strong>Tatie Créole</strong>, il y a Sylvie : passionnée de
+            gastronomie antillaise depuis toujours, elle perpétue les recettes
+            transmises de génération en génération en Guadeloupe, sans jamais
+            tricher sur les temps de marinade ni sur la qualité des épices.
+          </p>
+          <p class="about-text">
+            Chaque plat est préparé à la commande avec des produits frais locaux
+            — piment végétarien parfumé, bois d'Inde, cives, christophines du
+            terroir et poissons fraîchement pêchés. Que ce soit pour votre
+            déjeuner de la semaine ou pour régaler 80 invités lors d'un baptême,
+            vous retrouvez le même goût authentique et la même chaleur humaine.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar-card">
+              <span class="pillar-icon" aria-hidden="true">🌶️</span>
+              <div>
+                <h3>Épices &amp; Marinades Péyi</h3>
+                <p>Colombo torréfié, citron vert, ail et herbes fraîches dosés avec justesse.</p>
+              </div>
+            </div>
+            <div class="pillar-card">
+              <span class="pillar-icon" aria-hidden="true">🥬</span>
+              <div>
+                <h3>Circuits Courts Locaux</h3>
+                <p>Légumes racines, fruits et produits choisis auprès des producteurs de Basse-Terre.</p>
+              </div>
+            </div>
+            <div class="pillar-card">
+              <span class="pillar-icon" aria-hidden="true">🍲</span>
+              <div>
+                <h3>Portions Généreuses</h3>
+                <p>Des barquettes bien servies et des buffets pensés pour que personne ne manque.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SECTION LA CARTE & TARIFS INDICATIFS -->
+    <section class="section menu-section" id="la-carte" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">La Carte &amp; Tarifs Indicatifs</p>
+          <h2 id="menu-title" class="section-title">
+            Les spécialités de Tatie Créole
+          </h2>
+          <p class="section-subtitle">
+            Filtrez par envie et ajoutez directement vos coups de cœur à votre
+            demande de commande ou de devis.
+          </p>
+        </div>
+
+        <!-- Filtres par catégories -->
+        <div class="menu-filters" role="tablist" aria-label="Filtrer les catégories de plats">
+          <button
+            type="button"
+            class="filter-pill is-active"
+            data-filter="all"
+            role="tab"
+            aria-selected="true"
+          >
+            Toute la carte
+          </button>
+          <button
+            type="button"
+            class="filter-pill"
+            data-filter="apero"
+            role="tab"
+            aria-selected="false"
+          >
+            L'apéro &amp; Mignardises
+          </button>
+          <button
+            type="button"
+            class="filter-pill"
+            data-filter="plats"
+            role="tab"
+            aria-selected="false"
+          >
+            Les Plats du Soleil
+          </button>
+          <button
+            type="button"
+            class="filter-pill"
+            data-filter="evenements"
+            role="tab"
+            aria-selected="false"
+          >
+            Formules Événements
+          </button>
+        </div>
+
+        <!-- Grille interactive des plats -->
+        <div class="menu-grid" id="menuGrid">
+          <!-- CATÉGORIE 1 : L'APÉRO & MIGNARDISES -->
+          <article class="menu-card reveal" data-category="apero">
+            <div class="menu-card-media">
+              <img
+                src="assets/images/apero-accras.jpg"
+                alt="Accras de morue dorés, boudins créoles et pâtés salés avec citron vert"
+                loading="lazy"
+                width="800"
+                height="600"
+              />
+              <span class="category-badge badge-turmeric">L'apéro &amp; Mignardises</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Accras de morue croustillants</h3>
+                <span class="price-tag">À partir de 10 € <small>/ barquette</small></span>
+              </div>
+              <p>
+                Pâte légère au piment végétarien et cives, frite minute pour un
+                cœur fondant et un extérieur bien doré (barquette de 15 pièces).
+              </p>
+              <button
+                type="button"
+                class="btn-add-dish"
+                data-dish="Accras de morue (à partir de 10 € / barquette)"
+                data-price="10"
+              >
+                + Ajouter à ma demande
+              </button>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="apero">
+            <div class="menu-card-media">
+              <img
+                src="assets/images/apero-accras.jpg"
+                alt="Assortiment de boudins créoles et pâtés salés antillais"
+                loading="lazy"
+                width="800"
+                height="600"
+              />
+              <span class="category-badge badge-turmeric">L'apéro &amp; Mignardises</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Boudins créoles &amp; Pâtés salés</h3>
+                <span class="price-tag">À partir de 10 € <small>/ barquette</small></span>
+              </div>
+              <p>
+                Boudin rouge traditionnel ou boudin blanc de poisson, accompagnés
+                de mini pâtés salés feuilletés au porc ou à la morue.
+              </p>
+              <button
+                type="button"
+                class="btn-add-dish"
+                data-dish="Boudins créoles & Pâtés salés (à partir de 10 € / barquette)"
+                data-price="10"
+              >
+                + Ajouter à ma demande
+              </button>
+            </div>
+          </article>
+
+          <!-- CATÉGORIE 2 : LES PLATS DU SOLEIL -->
+          <article class="menu-card reveal" data-category="plats">
+            <div class="menu-card-media">
+              <img
+                src="assets/images/plats-colombo.jpg"
+                alt="Colombo de poulet ou cabri mijoté au curcuma et épices"
+                loading="lazy"
+                width="800"
+                height="600"
+              />
+              <span class="category-badge badge-terracotta">Les Plats du Soleil</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Colombo de poulet ou cabri</h3>
+                <span class="price-tag">12 € à 15 € <small>/ part</small></span>
+              </div>
+              <p>
+                Viande marinée 24h au citron vert, ail et poudre à colombo,
+                mijotée doucement avec pommes de terre, aubergine et riz créole.
+              </p>
+              <button
+                type="button"
+                class="btn-add-dish"
+                data-dish="Colombo de poulet ou cabri (12 € à 15 € / part)"
+                data-price="13.5"
+              >
+                + Ajouter à ma demande
+              </button>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="plats">
+            <div class="menu-card-media">
+              <img
+                src="assets/images/plats-colombo.jpg"
+                alt="Dombrés aux crevettes et court-bouillon de poisson"
+                loading="lazy"
+                width="800"
+                height="600"
+              />
+              <span class="category-badge badge-terracotta">Les Plats du Soleil</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Dombrés crevettes ou Court-bouillon</h3>
+                <span class="price-tag">13 € à 15 € <small>/ part</small></span>
+              </div>
+              <p>
+                Boulettes de farine façonnées à la main dans une sauce tomatée
+                aux crevettes, ou poisson frais en court-bouillon citronné.
+              </p>
+              <button
+                type="button"
+                class="btn-add-dish"
+                data-dish="Dombrés crevettes / Court-bouillon de poisson (13 € à 15 € / part)"
+                data-price="14"
+              >
+                + Ajouter à ma demande
+              </button>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="plats">
+            <div class="menu-card-media">
+              <img
+                src="assets/images/hero-feast.jpg"
+                alt="Gratin de christophine doré au four"
+                loading="lazy"
+                width="800"
+                height="600"
+              />
+              <span class="category-badge badge-terracotta">Les Plats du Soleil</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Gratin de christophine maison</h3>
+                <span class="price-tag">À partir de 12 € <small>/ part</small></span>
+              </div>
+              <p>
+                Christophines fondantes en béchamel épicée à la muscade et au
+                bois d'Inde, gratinées au four. Existe en version végétarienne ou jambon.
+              </p>
+              <button
+                type="button"
+                class="btn-add-dish"
+                data-dish="Gratin de christophine maison (à partir de 12 € / part)"
+                data-price="12"
+              >
+                + Ajouter à ma demande
+              </button>
+            </div>
+          </article>
+
+          <!-- CATÉGORIE 3 : FORMULES ÉVÉNEMENTS / ASSORTIMENTS -->
+          <article class="menu-card reveal" data-category="evenements">
+            <div class="menu-card-media">
+              <img
+                src="assets/images/buffet-evenement.jpg"
+                alt="Buffet créole complet pour anniversaire, baptême et repas de famille"
+                loading="lazy"
+                width="800"
+                height="600"
+              />
+              <span class="category-badge badge-leaf">Formules Événements</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Buffet « Soleil des Îles »</h3>
+                <span class="price-tag">Dès 24 € <small>/ pers. (sur devis)</small></span>
+              </div>
+              <p>
+                Idéal pour anniversaires, baptêmes et repas de famille (min. 10
+                personnes) : assortiment d'entrées chaudes, 2 plats au choix et
+                garnitures créoles.
+              </p>
+              <button
+                type="button"
+                class="btn-add-dish"
+                data-dish="Formule Buffet Soleil des Îles (sur devis, dès 24 € / pers.)"
+                data-price="24"
+              >
+                + Ajouter à ma demande
+              </button>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="evenements">
+            <div class="menu-card-media">
+              <img
+                src="assets/images/buffet-evenement.jpg"
+                alt="Assortiment cocktail dînatoire antillais"
+                loading="lazy"
+                width="800"
+                height="600"
+              />
+              <span class="category-badge badge-leaf">Formules Événements</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Cocktail Dînatoire &amp; Plateaux</h3>
+                <span class="price-tag">Sur devis <small>(selon convives)</small></span>
+              </div>
+              <p>
+                Plateaux apéritifs sur mesure : accras, boudins, bokits miniatures,
+                verrines féroce d'avocat et douceurs coco pour vos réceptions.
+              </p>
+              <button
+                type="button"
+                class="btn-add-dish"
+                data-dish="Cocktail Dînatoire & Plateaux sur mesure (sur devis)"
+                data-price="0"
+              >
+                + Ajouter à ma demande
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Mention visible obligatoire -->
+        <div class="price-disclaimer" role="note">
+          <span aria-hidden="true">ℹ️</span>
+          <p>
+            <strong>Tarifs indicatifs</strong> — grille définitive confirmée lors du devis selon le nombre de convives, les produits de saison et le mode de livraison.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. SECTION COMMANDE & LIVRAISON (Basse-Terre) -->
+    <section class="section order-section" id="commande-livraison" aria-labelledby="order-title">
+      <div class="container">
+        <div class="order-layout">
+          <!-- Colonne gauche : Explication Click & Collect + Livraison -->
+          <div class="order-info reveal">
+            <p class="section-eyebrow">Commande &amp; Livraison</p>
+            <h2 id="order-title" class="section-title">
+              Simple, rapide et adapté à vos envies en Basse-Terre.
+            </h2>
+            <p class="order-intro">
+              Que vous ayez envie d'un bon plat chaud pour ce week-end ou d'un
+              menu complet pour un événement, Sylvie vous répond rapidement pour
+              valider votre commande.
+            </p>
+
+            <div class="delivery-cards">
+              <div class="delivery-card">
+                <div class="delivery-icon" aria-hidden="true">🛍️</div>
+                <div>
+                  <h3>Click &amp; Collect — Trois-Rivières</h3>
+                  <p>
+                    Retrait directement sur place à Trois-Rivières aux créneaux
+                    convenus ensemble. Emballage soigné, prêt à déguster.
+                  </p>
+                </div>
+              </div>
+
+              <div class="delivery-card">
+                <div class="delivery-icon" aria-hidden="true">🚗</div>
+                <div>
+                  <h3>Livraison à proximité (Zone Basse-Terre)</h3>
+                  <p>
+                    Livraison possible sur Trois-Rivières, Gourbeyre, Capesterre-Belle-Eau,
+                    Basse-Terre et communes voisines (modalités confirmées au devis).
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="quick-contact-box">
+              <p class="quick-contact-label">Besoin d'une réponse express ?</p>
+              <div class="quick-contact-actions">
+                <a
+                  href="https://wa.me/590690000000?text=Bonjour%20Tatie%20Cr%C3%A9ole%20!%20Je%20souhaite%20commander%20ou%20demander%20un%20devis."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-whatsapp"
+                >
+                  💬 Écrire sur WhatsApp
+                </a>
+                <a
+                  href="mailto:contact@tatiecreole.gp?subject=Demande%20de%20commande%20/%20devis%20-%20Tatie%20Cr%C3%A9ole"
+                  class="btn btn-outline-dark"
+                >
+                  ✉️ Envoyer un e-mail
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Colonne droite : Formulaire de réservation / devis -->
+          <div class="order-form-wrapper reveal">
+            <form id="quoteForm" class="quote-form" novalidate>
+              <div class="form-header">
+                <h3>Demande de commande ou devis</h3>
+                <p>Remplissez ce formulaire : votre message WhatsApp ou e-mail est généré automatiquement.</p>
+              </div>
+
+              <!-- Aperçu des plats ajoutés depuis la carte -->
+              <div class="selected-dishes-box" id="selectedDishesBox" aria-live="polite">
+                <div class="selected-dishes-header">
+                  <span>Plats présélectionnés</span>
+                  <button type="button" id="clearDishesBtn" class="btn-clear-dishes" hidden>
+                    Tout effacer
+                  </button>
+                </div>
+                <ul id="selectedDishesList" class="selected-dishes-list">
+                  <li class="empty-selection">Aucun plat ajouté depuis la carte — vous pouvez en choisir ci-dessous ou cliquer « + Ajouter » sur la carte.</li>
+                </ul>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="clientName">Nom &amp; Prénom <span class="req">*</span></label>
+                  <input
+                    type="text"
+                    id="clientName"
+                    name="clientName"
+                    placeholder="Ex : Mélanie Laurent"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="clientPhone">Téléphone / WhatsApp <span class="req">*</span></label>
+                  <input
+                    type="tel"
+                    id="clientPhone"
+                    name="clientPhone"
+                    placeholder="Ex : 0690 12 34 56"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="desiredDate">Date souhaitée <span class="req">*</span></label>
+                  <input type="date" id="desiredDate" name="desiredDate" required />
+                </div>
+                <div class="form-group">
+                  <label for="guestCount">Nombre de personnes <span class="req">*</span></label>
+                  <input
+                    type="number"
+                    id="guestCount"
+                    name="guestCount"
+                    min="1"
+                    max="300"
+                    value="4"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="needType">Type de besoin <span class="req">*</span></label>
+                  <select id="needType" name="needType" required>
+                    <option value="Plat du quotidien / Barquette">Plat du quotidien / Barquette</option>
+                    <option value="Événement / Buffet traiteur">Événement / Buffet traiteur</option>
+                    <option value="Assortiment apéro">Assortiment apéro</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="deliveryMode">Mode de réception <span class="req">*</span></label>
+                  <select id="deliveryMode" name="deliveryMode" required>
+                    <option value="Click & Collect (Trois-Rivières)">Click &amp; Collect (Trois-Rivières)</option>
+                    <option value="Livraison (Zone Basse-Terre)">Livraison (Zone Basse-Terre)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="dishChoice">Choix des plats &amp; précisions</label>
+                <textarea
+                  id="dishChoice"
+                  name="dishChoice"
+                  rows="3"
+                  placeholder="Ex : 2 parts de colombo de poulet, 1 barquette d'accras, sans piment fort..."
+                ></textarea>
+              </div>
+
+              <p class="form-error" id="formError" role="alert" hidden></p>
+
+              <div class="form-actions">
+                <button type="submit" data-channel="whatsapp" class="btn btn-whatsapp btn-block">
+                  💬 Envoyer la demande sur WhatsApp
+                </button>
+                <button type="button" id="sendEmailBtn" class="btn btn-outline-dark btn-block">
+                  ✉️ Envoyer par e-mail
+                </button>
+              </div>
+
+              <div class="form-confirmation" id="formConfirmation" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 5. FOOTER -->
+  <footer class="site-footer" id="infos-pratiques">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand brand-footer">
+          <span class="brand-mark" aria-hidden="true">🌿</span>
+          <span class="brand-text">
+            <span class="brand-name">Tatie Créole</span>
+            <span class="brand-sub">Cuisine de Guadeloupe par Sylvie</span>
+          </span>
+        </a>
+        <p class="footer-desc">
+          Gastronomie créole authentique et généreuse, préparée sur commande
+          pour vos repas quotidiens et vos grands moments.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Zone d'intervention</h4>
+        <p>📍 <strong>Trois-Rivières &amp; Basse-Terre</strong></p>
+        <p>Guadeloupe (97114)</p>
+        <p class="footer-note">Retrait Click &amp; Collect sur rendez-vous ou livraison de proximité.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Horaires de retrait &amp; Contact</h4>
+        <p>🕒 Mardi – Samedi : 10h30 – 19h00</p>
+        <p>🕒 Dimanche : sur commande événement</p>
+        <p>
+          📞 <a href="tel:+590690000000">0690 00 00 00</a> (WhatsApp)
+        </p>
+        <p>
+          ✉️ <a href="mailto:contact@tatiecreole.gp">contact@tatiecreole.gp</a>
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Suivre Tatie Créole</h4>
+        <div class="social-links">
+          <a href="#commande-livraison" class="social-pill" aria-label="Instagram Tatie Créole">
+            Instagram
+          </a>
+          <a href="#commande-livraison" class="social-pill" aria-label="Facebook Tatie Créole">
+            Facebook
+          </a>
+          <a
+            href="https://wa.me/590690000000"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="social-pill"
+          >
+            WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="currentYear"></span> Tatie Créole — Tous droits réservés. Fait avec amour en Guadeloupe.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
